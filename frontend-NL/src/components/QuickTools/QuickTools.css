@@ -1,0 +1,98 @@
+/* QuickTools.css */
+.quick-tools {
+  margin: 2rem 0;
+}
+
+.quick-tools h3 {
+  color: #FFD700;
+  font-size: 1.3rem;
+  margin-bottom: 1.5rem;
+}
+
+.tools-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.tool-card {
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 1.5rem;
+  display: flex;
+  gap: 1rem;
+  transition: all 0.3s;
+}
+
+.tool-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(0, 135, 81, 0.3);
+  box-shadow: 0 10px 20px rgba(0, 135, 81, 0.15);
+}
+
+.tool-icon {
+  font-size: 2.5rem;
+  line-height: 1;
+}
+
+.tool-info {
+  flex: 1;
+}
+
+.tool-info h4 {
+  margin: 0 0 0.5rem 0;
+  color: white;
+  font-size: 1.1rem;
+}
+
+.tool-info p {
+  margin: 0 0 1rem 0;
+  color: #94A3B8;
+  font-size: 0.9rem;
+}
+
+.tool-cost {
+  display: inline-block;
+  padding: 0.25rem 1rem;
+  background: rgba(255, 215, 0, 0.1);
+  border: 1px solid rgba(255, 215, 0, 0.2);
+  border-radius: 30px;
+  color: #FFD700;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.tool-btn {
+  width: 100%;
+  padding: 0.75rem;
+  background: linear-gradient(135deg, #008751, #00A36C);
+  border: none;
+  border-radius: 40px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.tool-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0, 135, 81, 0.3);
+}
+
+.tool-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  background: #4A5568;
+}
+
+@media screen and (max-width: 640px) {
+  .tools-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .tool-card {
+    padding: 1rem;
+  }
+}

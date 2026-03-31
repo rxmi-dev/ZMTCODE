@@ -1,0 +1,125 @@
+.protected-feature {
+  position: relative;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.protected-feature:hover {
+  opacity: 0.9;
+}
+
+.lock-icon {
+  margin-right: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.feature-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+  padding: 1rem;
+}
+
+.feature-prompt {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+  animation: fadeIn 0.3s ease;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+}
+
+.feature-prompt h3 {
+  color: #333;
+  margin-bottom: 1rem;
+  font-size: clamp(1.2rem, 4vw, 1.5rem);
+}
+
+.feature-prompt p {
+  color: #666;
+  margin-bottom: 1rem;
+  font-size: clamp(0.9rem, 3vw, 1rem);
+}
+
+.feature-prompt .credits-note {
+  color: #1976d2;
+  font-weight: 600;
+  background: #e3f2fd;
+  padding: 0.75rem;
+  border-radius: 8px;
+  margin: 1rem 0;
+}
+
+.prompt-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+.prompt-buttons button {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  flex: 1;
+  max-width: 120px;
+}
+
+.prompt-buttons .cancel-btn {
+  background: #f5f5f5;
+  color: #666;
+}
+
+.prompt-buttons .cancel-btn:hover {
+  background: #e0e0e0;
+}
+
+.prompt-buttons .login-btn {
+  background: #1976d2;
+  color: white;
+}
+
+.prompt-buttons .login-btn:hover {
+  background: #1565c0;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Responsive */
+@media screen and (max-width: 480px) {
+  .feature-prompt {
+    padding: 1.5rem;
+  }
+  
+  .prompt-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .prompt-buttons button {
+    max-width: 100%;
+    width: 100%;
+  }
+}

@@ -1,0 +1,261 @@
+/* QuickActions Glassmorphism Styles */
+.quick-actions-glass {
+  margin: 2.5rem 0;
+  width: 100%;
+}
+
+.quick-actions-glass h3 {
+  color: #FFD700;
+  font-size: 1.3rem;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  position: relative;
+  display: inline-block;
+}
+
+.quick-actions-glass h3::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 40px;
+  height: 3px;
+  background: linear-gradient(90deg, #FFD700, transparent);
+  border-radius: 2px;
+}
+
+.actions-glass-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.25rem;
+}
+
+.action-glass-card {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 1.5rem;
+  background: rgba(26, 30, 36, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: left;
+  width: 100%;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  position: relative;
+  overflow: hidden;
+}
+
+.action-glass-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+}
+
+.action-glass-card:hover:not(:disabled) {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+.action-glass-card.insufficient {
+  opacity: 0.6;
+  cursor: not-allowed;
+  filter: grayscale(0.3);
+}
+
+.action-glass-card.insufficient:hover {
+  transform: none;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.action-glass-card:disabled {
+  cursor: not-allowed;
+}
+
+.action-glass-icon {
+  font-size: 2.2rem;
+  width: 60px;
+  height: 60px;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  flex-shrink: 0;
+}
+
+.action-glass-content {
+  flex: 1;
+}
+
+.action-glass-content h4 {
+  margin: 0 0 0.35rem 0;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+}
+
+.action-glass-content p {
+  margin: 0 0 0.75rem 0;
+  color: rgba(203, 213, 224, 0.8);
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+.action-glass-cost {
+  display: inline-block;
+}
+
+.glass-free-badge {
+  background: rgba(72, 187, 120, 0.15);
+  border: 1px solid rgba(72, 187, 120, 0.3);
+  padding: 0.25rem 1rem;
+  border-radius: 30px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #48BB78;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+.glass-cost-badge {
+  padding: 0.25rem 1rem;
+  border-radius: 30px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  border: 1px solid currentColor;
+}
+
+.glass-warning {
+  margin-top: 1.5rem;
+  padding: 1rem 1.25rem;
+  background: rgba(255, 140, 0, 0.1);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 140, 0, 0.2);
+  border-radius: 16px;
+  color: #FFA726;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.95rem;
+}
+
+.warning-icon {
+  font-size: 1.2rem;
+}
+
+.buy-link {
+  background: none;
+  border: none;
+  color: #FFD700;
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: 0.95rem;
+  padding: 0;
+  margin-left: 0.25rem;
+  transition: all 0.2s;
+}
+
+.buy-link:hover {
+  color: #FFA500;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+  .actions-glass-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .action-glass-card {
+    padding: 1.25rem;
+  }
+  
+  .action-glass-icon {
+    width: 50px;
+    height: 50px;
+    font-size: 1.8rem;
+  }
+  
+  .quick-actions-glass h3 {
+    font-size: 1.2rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .action-glass-card {
+    padding: 1rem;
+    gap: 1rem;
+  }
+  
+  .action-glass-icon {
+    width: 45px;
+    height: 45px;
+    font-size: 1.5rem;
+    border-radius: 14px;
+  }
+  
+  .action-glass-content h4 {
+    font-size: 1rem;
+  }
+  
+  .action-glass-content p {
+    font-size: 0.8rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .glass-warning {
+    padding: 0.875rem 1rem;
+    font-size: 0.85rem;
+  }
+}
+
+/* Dark mode enhancement */
+@media (prefers-color-scheme: dark) {
+  .action-glass-card {
+    background: rgba(18, 22, 28, 0.7);
+  }
+}
+
+/* Animation for hover */
+@keyframes glassShine {
+  0% {
+    opacity: 0;
+    transform: translateX(-100%);
+  }
+  20% {
+    opacity: 0.3;
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+}
+
+.action-glass-card:hover::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+  animation: glassShine 1.5s ease;
+  pointer-events: none;
+}

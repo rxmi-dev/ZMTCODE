@@ -1,0 +1,477 @@
+/* MultiYearTracking.css - Full Responsive Styles */
+
+.multi-year-tracking {
+  background: rgba(26, 30, 36, 0.95);
+  border-radius: 24px;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  color: white;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  width: 100%;
+}
+
+@media screen and (max-width: 768px) {
+  .multi-year-tracking {
+    padding: 1.5rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .multi-year-tracking {
+    padding: 1rem;
+  }
+}
+
+.tracking-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+@media screen and (max-width: 640px) {
+  .tracking-header {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+.tracking-header h2 {
+  margin: 0;
+  font-size: 1.8rem;
+  color: #FFD700;
+}
+
+@media screen and (max-width: 768px) {
+  .tracking-header h2 {
+    font-size: 1.5rem;
+  }
+}
+
+.credit-badge {
+  background: rgba(255, 215, 0, 0.1);
+  border: 1px solid rgba(255, 215, 0, 0.3);
+  border-radius: 40px;
+  padding: 0.5rem 1.5rem;
+  color: #FFD700;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  color: #94A3B8;
+  font-size: 1.5rem;
+  cursor: pointer;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+}
+
+.close-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+/* Error Message */
+.error-message {
+  background: rgba(178, 34, 34, 0.1);
+  border: 1px solid rgba(178, 34, 34, 0.3);
+  border-radius: 12px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  color: #ff8a8a;
+  text-align: center;
+}
+
+/* Loading State */
+.loading {
+  text-align: center;
+  padding: 3rem;
+  color: #94A3B8;
+  font-size: 1.1rem;
+}
+
+/* Empty State */
+.empty-state {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: rgba(0, 0, 0, 0.2);
+  border: 2px dashed rgba(255, 255, 255, 0.1);
+  border-radius: 24px;
+}
+
+@media screen and (max-width: 480px) {
+  .empty-state {
+    padding: 2rem 1rem;
+  }
+}
+
+.empty-icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  opacity: 0.5;
+}
+
+.empty-state h3 {
+  margin: 0 0 0.5rem;
+  color: white;
+  font-size: 1.5rem;
+}
+
+.empty-state p {
+  color: #94A3B8;
+  margin: 0;
+}
+
+/* Years Grid */
+.years-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+@media screen and (max-width: 640px) {
+  .years-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.year-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  padding: 1.5rem;
+  cursor: pointer;
+  transition: all 0.3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.year-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(0, 135, 81, 0.3);
+  box-shadow: 0 15px 30px rgba(0, 135, 81, 0.15);
+}
+
+.year-card.selected {
+  border: 2px solid #FFD700;
+  background: rgba(255, 215, 0, 0.05);
+}
+
+.year-card.locked {
+  opacity: 0.8;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.year-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.year-header h3 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #FFD700;
+}
+
+.lock-badge {
+  font-size: 1.2rem;
+}
+
+/* Year Stats */
+.year-stat {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.stat-label {
+  color: #94A3B8;
+  font-size: 0.9rem;
+}
+
+.stat-value {
+  font-weight: 600;
+  color: white;
+}
+
+/* Year Change */
+.year-change {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+  text-align: center;
+}
+
+.positive {
+  color: #48BB78;
+}
+
+.negative {
+  color: #ff8a8a;
+}
+
+/* Lock Message */
+.lock-message {
+  text-align: center;
+  padding: 1rem 0;
+}
+
+.lock-message p {
+  color: #94A3B8;
+  margin-bottom: 1rem;
+}
+
+.unlock-btn {
+  padding: 0.75rem 2rem;
+  background: linear-gradient(135deg, #008751, #00A36C);
+  border: none;
+  border-radius: 40px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.unlock-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0, 135, 81, 0.3);
+}
+
+/* Year Details */
+.year-details {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.year-details h3 {
+  margin: 0 0 1.5rem;
+  color: #FFD700;
+  font-size: 1.5rem;
+}
+
+/* Summary Stats */
+.summary-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+@media screen and (max-width: 640px) {
+  .summary-stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+.stat-card {
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.stat-title {
+  display: block;
+  color: #94A3B8;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.stat-big {
+  display: block;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #FFD700;
+}
+
+/* Calculations List */
+.calculations-list {
+  margin-bottom: 2rem;
+}
+
+.calculations-list h4 {
+  margin: 0 0 1rem;
+  color: white;
+  font-size: 1.2rem;
+}
+
+.calculations-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.calculations-table th {
+  text-align: left;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.3);
+  color: #94A3B8;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.calculations-table td {
+  padding: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.calculations-table tr:last-child td {
+  border-bottom: none;
+}
+
+/* Mobile Responsive Table */
+@media screen and (max-width: 768px) {
+  .calculations-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+  
+  .calculations-table th,
+  .calculations-table td {
+    white-space: nowrap;
+  }
+}
+
+/* Type Badges */
+.type-badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 40px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.type-pit {
+  background: rgba(77, 171, 247, 0.2);
+  color: #4dabf7;
+}
+
+.type-cit {
+  background: rgba(139, 92, 246, 0.2);
+  color: #8B5CF6;
+}
+
+.type-vat {
+  background: rgba(255, 140, 0, 0.2);
+  color: #FF8C00;
+}
+
+.type-wht {
+  background: rgba(11, 79, 108, 0.2);
+  color: #4299E1;
+}
+
+.type-rent {
+  background: rgba(46, 125, 50, 0.2);
+  color: #48BB78;
+}
+
+.type-daily {
+  background: rgba(255, 215, 0, 0.2);
+  color: #FFD700;
+}
+
+/* View Button */
+.view-btn {
+  padding: 0.4rem 1rem;
+  background: rgba(66, 153, 225, 0.1);
+  border: 1px solid rgba(66, 153, 225, 0.2);
+  border-radius: 20px;
+  color: #4299E1;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.view-btn:hover {
+  background: rgba(66, 153, 225, 0.2);
+}
+
+/* Trend Section */
+.trend-section {
+  margin-top: 2rem;
+}
+
+.trend-section h4 {
+  margin: 0 0 1rem;
+  color: white;
+  font-size: 1.2rem;
+}
+
+.trend-chart {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 12px;
+  padding: 1.5rem;
+  overflow-x: auto;
+}
+
+.trend-bars {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-end;
+  height: 200px;
+  min-width: 300px;
+  gap: 1rem;
+}
+
+.trend-bar-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 60px;
+}
+
+.trend-bar {
+  width: 40px;
+  transition: height 0.3s;
+  border-radius: 4px 4px 0 0;
+}
+
+.income-bar {
+  background: linear-gradient(180deg, #4dabf7, #1971c2);
+}
+
+.tax-bar {
+  background: linear-gradient(180deg, #FFD700, #FF8C00);
+}
+
+.trend-year-label {
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+  color: #94A3B8;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .trend-bar {
+    width: 30px;
+  }
+  
+  .trend-bar-group {
+    width: 45px;
+  }
+}

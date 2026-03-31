@@ -1,0 +1,51 @@
+# backend/app/routes/__init__.py
+from app.routes import (
+    auth,
+    pit,
+    cit,
+    vat,
+    wht,
+    rent,
+    calculations,
+    credits,
+    stats,
+    badges,
+    referral,
+    health,
+    daily,
+    tax_years,
+    optimization,
+    export,
+    nrs,
+    bulk_upload,
+    reports,
+    teaser,
+    payments,
+)
+
+# DO NOT create a blueprint here! This file is just for organizing imports.
+
+# This file makes the routes directory a package
+__all__ = [
+    "auth",
+    "pit",
+    "cit",
+    "vat",
+    "wht",
+    "rent",
+    "calculations",
+    "credits",
+    "stats",
+    "badges",
+    "referral",
+    "health",
+    "daily",
+    "tax_years",
+    "optimization",
+    "export",
+    "nrs",
+    "bulk_upload",
+    "reports",
+    "teaser",
+    "payments",
+]

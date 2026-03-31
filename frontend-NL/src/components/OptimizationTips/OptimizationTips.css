@@ -1,0 +1,420 @@
+/* OptimizationTips.css - Full Responsive Styles */
+
+.optimization-tips {
+  background: rgba(26, 30, 36, 0.95);
+  border-radius: 24px;
+  padding: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+  color: white;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  width: 100%;
+}
+
+@media screen and (max-width: 768px) {
+  .optimization-tips {
+    padding: 1.5rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .optimization-tips {
+    padding: 1rem;
+  }
+}
+
+.tips-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.tips-header h2 {
+  margin: 0;
+  font-size: 1.8rem;
+  color: #FFD700;
+}
+
+@media screen and (max-width: 640px) {
+  .tips-header h2 {
+    font-size: 1.5rem;
+  }
+}
+
+.credit-badge {
+  background: rgba(255, 215, 0, 0.1);
+  border: 1px solid rgba(255, 215, 0, 0.3);
+  border-radius: 40px;
+  padding: 0.5rem 1.5rem;
+  color: #FFD700;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  color: #94A3B8;
+  font-size: 1.5rem;
+  cursor: pointer;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+}
+
+.close-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+/* Error Message */
+.error-message {
+  background: rgba(178, 34, 34, 0.1);
+  border: 1px solid rgba(178, 34, 34, 0.3);
+  border-radius: 12px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  color: #ff8a8a;
+  text-align: center;
+}
+
+/* Welcome Screen */
+.welcome-screen {
+  text-align: center;
+  padding: 3rem 2rem;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 16px;
+}
+
+@media screen and (max-width: 480px) {
+  .welcome-screen {
+    padding: 2rem 1rem;
+  }
+}
+
+.welcome-icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  opacity: 0.8;
+}
+
+.welcome-screen h3 {
+  margin: 0 0 0.5rem;
+  color: white;
+  font-size: 1.5rem;
+}
+
+.welcome-screen p {
+  color: #94A3B8;
+  margin-bottom: 2rem;
+}
+
+.generate-btn {
+  padding: 1rem 2rem;
+  background: linear-gradient(135deg, #008751, #00A36C);
+  border: none;
+  border-radius: 40px;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.generate-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 30px rgba(0, 135, 81, 0.4);
+}
+
+.generate-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.insufficient-notice {
+  margin-top: 1rem;
+  color: #FF8C00;
+}
+
+.buy-link {
+  background: none;
+  border: none;
+  color: #FFD700;
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+/* Loading State */
+.loading-state {
+  text-align: center;
+  padding: 3rem;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid rgba(255, 255, 255, 0.1);
+  border-top-color: #FFD700;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 1rem;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.loading-state p {
+  color: #94A3B8;
+}
+
+/* Savings Summary */
+.savings-summary {
+  background: linear-gradient(135deg, rgba(255, 215, 0, 0.15), rgba(255, 215, 0, 0.05));
+  border: 1px solid rgba(255, 215, 0, 0.3);
+  border-radius: 16px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+@media screen and (max-width: 640px) {
+  .savings-summary {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+.summary-icon {
+  font-size: 3rem;
+}
+
+.summary-text {
+  flex: 1;
+}
+
+.summary-label {
+  display: block;
+  color: #94A3B8;
+  font-size: 1rem;
+  margin-bottom: 0.25rem;
+}
+
+.summary-amount {
+  display: block;
+  font-size: 2rem;
+  font-weight: 800;
+  color: #FFD700;
+}
+
+/* Tips List */
+.tips-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.tip-card {
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.tip-card:hover {
+  border-color: rgba(0, 135, 81, 0.3);
+  box-shadow: 0 10px 20px rgba(0, 135, 81, 0.1);
+}
+
+.tip-card.implemented {
+  opacity: 0.7;
+  background: rgba(46, 125, 50, 0.05);
+}
+
+.tip-header {
+  display: flex;
+  align-items: center;
+  padding: 1.5rem;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+@media screen and (max-width: 640px) {
+  .tip-header {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+.tip-icon {
+  width: 50px;
+  height: 50px;
+  background: rgba(0, 135, 81, 0.1);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  flex-shrink: 0;
+}
+
+.tip-title {
+  flex: 1;
+}
+
+.tip-title h4 {
+  margin: 0 0 0.25rem;
+  color: white;
+  font-size: 1.1rem;
+}
+
+.tip-preview {
+  margin: 0;
+  color: #94A3B8;
+  font-size: 0.9rem;
+}
+
+.tip-savings-badge {
+  text-align: center;
+  min-width: 120px;
+}
+
+@media screen and (max-width: 640px) {
+  .tip-savings-badge {
+    width: 100%;
+  }
+}
+
+.savings-amount {
+  display: block;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #48BB78;
+}
+
+.savings-label {
+  display: block;
+  font-size: 0.8rem;
+  color: #94A3B8;
+}
+
+.tip-expand {
+  color: #94A3B8;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+/* Tip Details */
+.tip-details {
+  padding: 0 1.5rem 1.5rem 1.5rem;
+}
+
+@media screen and (max-width: 640px) {
+  .tip-details {
+    padding: 1rem;
+  }
+}
+
+.tip-description {
+  margin: 0 0 1.5rem;
+  line-height: 1.6;
+  color: #CBD5E0;
+}
+
+.tip-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+@media screen and (max-width: 480px) {
+  .tip-actions {
+    flex-direction: column;
+  }
+}
+
+.implement-btn {
+  padding: 0.75rem 1.5rem;
+  background: rgba(46, 125, 50, 0.1);
+  border: 1px solid rgba(46, 125, 50, 0.3);
+  border-radius: 40px;
+  color: #48BB78;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.implement-btn:hover {
+  background: rgba(46, 125, 50, 0.15);
+}
+
+.tip-action-btn {
+  padding: 0.75rem 1.5rem;
+  background: rgba(66, 153, 225, 0.1);
+  border: 1px solid rgba(66, 153, 225, 0.3);
+  border-radius: 40px;
+  color: #4299E1;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.tip-action-btn:hover {
+  background: rgba(66, 153, 225, 0.15);
+}
+
+.implemented-badge {
+  padding: 0.75rem 1.5rem;
+  background: rgba(46, 125, 50, 0.1);
+  border: 1px solid rgba(46, 125, 50, 0.3);
+  border-radius: 40px;
+  color: #48BB78;
+  display: inline-block;
+}
+
+/* Tips Footer */
+.tips-footer {
+  text-align: center;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.disclaimer {
+  color: #94A3B8;
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.refresh-btn {
+  padding: 1rem 2rem;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 40px;
+  color: #94A3B8;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.refresh-btn:hover {
+  background: rgba(255, 255, 255, 0.05);
+  color: white;
+}

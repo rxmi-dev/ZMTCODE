@@ -1,0 +1,71 @@
+# ============================================
+# ZERO MUMU TAX - .gitignore
+# ============================================
+
+# Environment files 
+.env
+.env.local
+.env.production
+.env.*.local
+
+# Backend Python
+backend-NL/__pycache__/
+backend-NL/*.pyc
+backend-NL/*.pyo
+backend-NL/*.pyd
+backend-NL/.Python
+backend-NL/env/
+backend-NL/venv/
+backend-NL/ENV/
+backend-NL/*.db
+backend-NL/*.sqlite
+backend-NL/*.sqlite3
+backend-NL/instance/
+backend-NL/.pytest_cache/
+backend-NL/.coverage
+backend-NL/htmlcov/
+backend-NL/logs/
+backend-NL/*.log
+
+# Frontend Node
+frontend-NL/node_modules/
+frontend-NL/dist/
+frontend-NL/build/
+frontend-NL/.vite/
+frontend-NL/.vitest/
+frontend-NL/coverage/
+frontend-NL/*.log
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Migration files (optional - keep versioned ones, ignore compiled)
+backend-NL/migrations/__pycache__/
+backend-NL/migrations/*.pyc
+backend-NL/migrations/versions/*.pyc
+
+# Test artifacts
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+.coverage.*
+*.cover
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/

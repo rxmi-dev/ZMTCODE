@@ -1,0 +1,386 @@
+/* ExportExcel.css - Full Responsive Styles */
+
+.export-excel {
+  background: rgba(26, 30, 36, 0.95);
+  border-radius: 24px;
+  padding: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+  color: white;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  width: 100%;
+}
+
+@media screen and (max-width: 768px) {
+  .export-excel {
+    padding: 1.5rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .export-excel {
+    padding: 1rem;
+  }
+}
+
+.export-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.export-header h2 {
+  margin: 0;
+  font-size: 1.8rem;
+  color: #FFD700;
+}
+
+@media screen and (max-width: 640px) {
+  .export-header h2 {
+    font-size: 1.5rem;
+  }
+}
+
+.credit-badge {
+  background: rgba(255, 215, 0, 0.1);
+  border: 1px solid rgba(255, 215, 0, 0.3);
+  border-radius: 40px;
+  padding: 0.5rem 1.5rem;
+  color: #FFD700;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  color: #94A3B8;
+  font-size: 1.5rem;
+  cursor: pointer;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s;
+}
+
+.close-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+/* Error Message */
+.error-message {
+  background: rgba(178, 34, 34, 0.1);
+  border: 1px solid rgba(178, 34, 34, 0.3);
+  border-radius: 12px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  color: #ff8a8a;
+  text-align: center;
+}
+
+/* Export Container */
+.export-container {
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 16px;
+  padding: 1.5rem;
+}
+
+@media screen and (max-width: 480px) {
+  .export-container {
+    padding: 1rem;
+  }
+}
+
+/* Selection Bar */
+.selection-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 12px;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+@media screen and (max-width: 640px) {
+  .selection-bar {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+.selection-info {
+  font-size: 1rem;
+}
+
+.selected-count {
+  color: #FFD700;
+  font-weight: 600;
+  margin-right: 0.25rem;
+}
+
+.total-count {
+  color: #94A3B8;
+}
+
+.select-all-btn {
+  padding: 0.5rem 1.5rem;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 40px;
+  color: white;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.select-all-btn:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* Loading State */
+.loading-state {
+  text-align: center;
+  padding: 3rem;
+}
+
+.spinner {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  border: 3px solid rgba(255, 255, 255, 0.1);
+  border-top-color: #FFD700;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 1rem;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.loading-state p {
+  color: #94A3B8;
+}
+
+/* Calculations List */
+.calculations-list {
+  margin-bottom: 2rem;
+  overflow-x: auto;
+}
+
+.calculations-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px;
+}
+
+.calculations-table th {
+  text-align: left;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.3);
+  color: #94A3B8;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.calculations-table td {
+  padding: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.calculations-table input[type="checkbox"] {
+  width: 1.2rem;
+  height: 1.2rem;
+  accent-color: #008751;
+  cursor: pointer;
+}
+
+/* Type Badges */
+.type-badge {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 40px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.type-pit {
+  background: rgba(77, 171, 247, 0.2);
+  color: #4dabf7;
+}
+
+.type-cit {
+  background: rgba(139, 92, 246, 0.2);
+  color: #8B5CF6;
+}
+
+.type-vat {
+  background: rgba(255, 140, 0, 0.2);
+  color: #FF8C00;
+}
+
+.type-wht {
+  background: rgba(11, 79, 108, 0.2);
+  color: #4299E1;
+}
+
+.type-rent {
+  background: rgba(46, 125, 50, 0.2);
+  color: #48BB78;
+}
+
+.type-daily {
+  background: rgba(255, 215, 0, 0.2);
+  color: #FFD700;
+}
+
+.amount-cell {
+  font-weight: 600;
+  color: #FFD700;
+}
+
+/* Export Footer */
+.export-footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 1.5rem;
+}
+
+.export-summary {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 12px;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+@media screen and (max-width: 640px) {
+  .export-summary {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+.summary-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.summary-label {
+  color: #94A3B8;
+  font-size: 0.85rem;
+  margin-bottom: 0.25rem;
+}
+
+.summary-value {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.summary-value.insufficient {
+  color: #ff8a8a;
+}
+
+.summary-value.sufficient {
+  color: #48BB78;
+}
+
+/* Export Button */
+.export-btn {
+  width: 100%;
+  padding: 1.25rem;
+  background: linear-gradient(135deg, #008751, #00A36C);
+  border: none;
+  border-radius: 40px;
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.export-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 30px rgba(0, 135, 81, 0.4);
+}
+
+.export-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.export-btn .spinner {
+  width: 20px;
+  height: 20px;
+  border-width: 2px;
+  margin: 0;
+}
+
+/* Export Info */
+.export-info {
+  margin-top: 1.5rem;
+  padding: 1.5rem;
+  background: rgba(66, 153, 225, 0.1);
+  border: 1px solid rgba(66, 153, 225, 0.2);
+  border-radius: 12px;
+}
+
+.export-info h4 {
+  margin: 0 0 1rem;
+  color: #4299E1;
+  font-size: 1.1rem;
+}
+
+.export-info ul {
+  margin: 0;
+  padding-left: 1.5rem;
+  color: #CBD5E0;
+}
+
+.export-info li {
+  margin-bottom: 0.5rem;
+}
+
+/* Empty State */
+.empty-state {
+  text-align: center;
+  padding: 3rem;
+  background: rgba(0, 0, 0, 0.2);
+  border: 2px dashed rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+}
+
+.empty-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  opacity: 0.5;
+}
+
+.empty-state h3 {
+  margin: 0 0 0.5rem;
+  color: white;
+}
+
+.empty-state p {
+  color: #94A3B8;
+}
